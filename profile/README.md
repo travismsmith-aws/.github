@@ -6,7 +6,7 @@ Personal AWS projects by Travis Smith: infrastructure as code, automation, and t
 
 - **Everything is code.** Organization settings, repository defaults and branch rulesets are managed with Terraform.
 - **Every change goes through a pull request,** with automated checks that must pass before merging.
-- **Actions are pinned.** Workflows use only GitHub-owned actions and this organization's own, each pinned to a full commit SHA.
+- **Actions are pinned.** Workflows use only GitHub-owned actions, this organization's own and release-please, each pinned to a full commit SHA.
 - **Releases are automated.** Versions and changelogs come from [Conventional Commits](https://www.conventionalcommits.org/) through release-please, and version tags are protected.
 
 Most repositories here are private. Anything shared publicly will appear below.
